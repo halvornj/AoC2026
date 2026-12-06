@@ -128,3 +128,7 @@ This /should/ be big-O of the sorting alg. the other part is linear.
 
 #+RESULTS:
 : 
+
+
+** Day 2
+The code from day 1 is modified for day 2. To get back to Day 1, swap c-max for c-min, change the comparator in (update-top-three), and swap the high init-values for 1's.
