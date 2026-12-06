@@ -1,0 +1,93 @@
+* Day 2
+
+#+CALL: common.org:preamble()
+
+#+NAME: read-lines
+#+BEGIN_SRC elisp :var filename="input"
+(setq input (split-string (car (get-input "input")) "" t))
+#+END_SRC
+
+#+RESULTS: read-lines
+| r | y | y | r | b | v | b | r | o | r | o | v | r | y | o | b | o | r | o | b | o | r | o | b | v | y | v | v | v | y | y | r | y | v | r | o | y | r | b | o | o | o | y | y | o | o | o | v | b | r | r | o | r | o | o | b | o | r | o | r | r | o | b | o | b | o | o | y | o | b | r | v | o | b | y | o | v | o | r | o | v | b | r | v | b | b | o | r | v | o | o | b | v | r | o | o | r | r | v | r | o | y | o | o | v | v | b | b | v | o | o | o | r | r | v | o | b | y | v | o | b | v | y | r | o | b | b | o | b | r | r | b | y | o | r | o | v | b | y | v | r | b | r | r | b | o | o | r | y | y | r | y | r | r | r | r | o | v | o | y | o | o | o | r | r | b | o | b | o | y | v | y | o | r | b | b | o | o | o | r | v | b | o | r | v | y | y | b | o | r | b | b | o | r | o | y | r | v | r | r | r | o | v | r | b | o | o | r | r | o | v | b | r | v | b | r | o | b | b | v | b | r | r | r | r | o | o | r | o | v | v | o | y | r | r | b | v | o | o | r | o | v | v | o | b | o | o | r | v | r | r | b | o | o | o | y | b | r | b | r | r | r | o | o | o | r | r | y | r | o | o | o | r | b | r | y | r | o | r | o | v | y | y | r | y | o | y | r | v | r | r | o | b | b | b | b | o | v | v | v | o | r | r | o | o | r | o | y | o | r | o | v | o | y | r | y | v | b | v | o | b | r | b | v | y | o | r | o | b | v | y | v | v | y | r | o | v | r | r | v | v | b | v | b | y | o | v | v | y | o | r | r | r | b | y | r | y | b | y | r | r | r | v | r | r | o | v | r | o | v | o | r | r | y | o | y | y | r | r | y | o | o | r | b | o | b | r | r | v | o | v | y | v | r | b | o | b | r | v | b | v | r | o | b | r | o | v | r | b | b | y | o | r | y | y | o | o | b | v | o | r | r | v | b | o | y | b | b | o | b | r | r | o | y | v | o | r | o | o | y | y | o | v | r | b | b | v | b | y | o | v | o | v | o | o | y | v | b | r | o | b | o | b | b | b | y | y | b | b | r | v | v | r | v | y | r | r | o | b | b | b | o | o | o | v | o | y | o | v | r | o | v | b | o | b | y | v | v | y | r | o | o | o | b | y | r | b | v | r | o | b | v | o | o | y | b | v | b | b | o | r | o | o | r | y | r | b | b | r | v | b | y | b | r | r | b | r | o | o | r | v | b | y | y | y | r | b | v | r | b | y | o | r | o | r | y | r | r | y | r | r | r | r | o | y | o | o | r | r | y | v | v | y | o | o | r | b | o | v | r | v | r | v | b | y | r | y | v | b | o | b | o | r | o | o | r | o | v | v | b | y | r | y | o | b | o | r | o | o | b | b | b | y | b | b | o | v | y | v | o | r | b | r | v | o | r | o | o | o | v | y | r | b | b | v | o | y | o | b | v | r | v | v | b | o | o | r | r | o | o | o | y | y | r | r | b | r | o | b | y | v | v | b | o | b | r | y | o | r | y | b | r | b | b | r | r | b | o | r | v | y | b | r | b | r | o | o | v | r | b | v | v | r | v | b | v | r | v | r | r | o | b | o | v | v | o | v | o | y | r | r | r | b | y | r | y | v | o | o | y | r | o | b | v | r | b | o | r | o | o | r | o | r | o | v | o | r | v | r | r | r | o | r | v | y | o | o | r | o | v | v | b | v | r | b | o | r | b | r | b | o | b | r | o | v | o | b | v | y | b | r | o | v | v | b | b | o | y | o | o | o | y | r | o | o | r | r | v | r | o | y | r | y | v | b | v | o | o | r | v | b | b | r | b | b | b | b | y | y | r | y | y | r | o | v | y | y | b | o | r | o | r | b | b | r | r | o | v | v | r | r | v | v | r | r | v | r | y | o | y | o | r | o | r | o | r | o | o | b | v | b | r | b | o | o | b | v | v | y | r | b | y | v | b | r | v | r | o | r | b | v | o | y | y | o | o | r | o | v | b | v | y | b | b | y | o | y | r | r | r | b | v | v | y | v | v | v | b | o | o | r | r | r | v | o | y | r | y | r | v | r | r | r | y | b | b | v | y | o | y | b | r | b | b | v | r | v | y | o | o | b | y | b | o | v | r | o | b | o | o | v | o | r | o | r | y | r | b | r | r | b | o | y | y | v | y | o | b | r | v | v | v | o | r | b | o | b | b | v | y | b | r | y | o | b | r | y | b | v | o | o | o | b | v | r | o | o | b | r | r | o | r | v | y | r | y | v | o | b | o | o | o | v | b | r | o | b | r | r | r | v | r | b | y | r | b | b | r | r | v | o | r | v | v | r | y | o | y | r | r | r | o | r | b | v | b | r | b | b | b | o | v | r | o | y | v | o | o | r | o | o | o | r | b | v | y | b | b | o | b | v | y | y | r | y | r | v | o | v | o | b | r | b | b | o | y |
+
+** Part 1
+Iterative-/ish/ for each insruction (target):
+- walk infinite list, counting steps
+set current position to target
+iterate
+
+This is just to prepare the infinite list.
+I do sort of miss the "!" from Scheme for destructive functions... (shoutout sicp)
+#+BEGIN_SRC elisp
+(setq order (cons "r" (cons "o" (cons "y" (cons "g" (cons "b" (cons "v" 'x)))))))
+(setcdr (cdr (cdr (cdr (cdr (cdr order))))) order)
+#+END_SRC
+
+#+RESULTS:
+: (r o y g b v r o y g b v . #6)
+
+#+BEGIN_SRC elisp
+(defun follow-instruction (current-pos target)
+    "given the current position (as char) and the target position, count the steps taken."
+
+    (defun follow-iter (cur-pt acc)
+      (if
+       (equal (car cur-pt) target) acc
+       (follow-iter (cdr cur-pt) (1+ acc))))
+
+    (defun find-start (pointer)
+      (if
+	  (equal (car pointer) current-pos) pointer
+	(find-start (cdr pointer))))
+
+    (follow-iter (cdr (find-start order)) 1))
+#+END_SRC
+#+RESULTS:
+: follow-instruction
+
+Testing:
+#+BEGIN_SRC elisp
+(follow-instruction "v" "b")
+#+END_SRC
+#+RESULTS:
+: 5
+*** part1 solution
+#+BEGIN_SRC elisp
+(defun exec (instructions)
+  "given a list of instructions [o, b, b, v b], return the total distance"
+
+  (defun exec-iter (instr current-pos acc)
+    (cond
+     ((null instr) acc) 
+     ;;((null (car instr)) acc) ;; quirk of the input split - stray nil at the end of list.
+     (t (exec-iter (cdr instr) (car instr) (+ acc (follow-instruction current-pos (car instr)))))))
+  
+  (exec-iter instructions "r" 0))
+
+(exec input)
+#+END_SRC
+
+#+RESULTS:
+: 3914
+
+** Part 2
+Okay. I know we can just do some mathematics: Count the occurence of each instruction.
+Each instruction /x/ -> /x/ would always be 6 moves.
+Without even bothering with proper programming we can assume that all instructions (roygbv) occur at least once,
+and the max distance between these is also entirely determined (r -> v: 5, v -> b: 4) and so on.
+
+These transitions of /x/ to /y/ would only happen once, so we could just add 15 (5+4...) at the end.
+
+
+But. I've written all these functions, and the input is tiny. Instead, i'll just do another Pro LISP Move^{TM}.
+Sort the input by predicate of ordered by =rvbgyo=, and run the same thing again.
+
+#+BEGIN_SRC elisp
+(setq input-2 (sort input (lambda (x y)
+			    (< (string-search x "rvbgyo") (string-search y "rvbgyo")))))
+
+(exec input-2)
+#+END_SRC
+#+RESULTS:
+: 6451
+

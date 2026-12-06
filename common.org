@@ -1,0 +1,11 @@
+#+TITLE: Shared AoC helpers
+
+#+NAME: preamble
+#+BEGIN_SRC elisp :results silent
+  (setq max-lisp-eval-depth 10000)
+  (defun get-input (filename)
+    "Return a list of lines of the file at FILENAME."
+    (with-temp-buffer
+      (insert-file-contents filename)
+      (split-string (buffer-string) "\n" t)))
+#+END_SRC
